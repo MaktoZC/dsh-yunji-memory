@@ -1,0 +1,47 @@
+{
+  "name": "dsh-yunji-memory",
+  "version": "0.2.0",
+  "description": "统一记忆总账「云笈」：两层记忆（长期记忆 + 短期记忆）、遗忘曲线衰减与巩固转正、IDF 加权检索、规则粗筛 + LLM 成稿提炼（带证据引文与前因后果）、多源只读导入、侧栏面板浏览。只暴露 memory_hub_* 工具，数据全部留在本机。",
+  "type": "module",
+  "main": "lib/host.js",
+  "exports": {
+    ".": "./lib/host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/autosummary.test.mjs && node test/sync-soul.test.mjs && node test/store-corrupt.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "memory",
+    "llm"
+  ],
+  "author": "MaktoZC",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MaktoZC/dsh-yunji-memory.git"
+  }
+}
+
+

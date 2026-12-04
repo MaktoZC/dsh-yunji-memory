@@ -1,0 +1,4 @@
+# DSH「统一记忆总账」—— 旁挂 fish / 灵枢 / soul-md，四源只读导入、去重合并
+- insert:
+    - id: yunji-memory
+      name: 'dsh-yunji-memory'
